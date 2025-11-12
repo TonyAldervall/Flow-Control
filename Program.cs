@@ -1,6 +1,6 @@
 ﻿using System.IO.IsolatedStorage;
 
-namespace Övning_2___Flow_Control
+namespace Flow_Control
 {
     internal class Program
     {
